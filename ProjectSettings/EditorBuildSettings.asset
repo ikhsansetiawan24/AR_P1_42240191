@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 0
+    path: Assets/Scenes/P2_TrackingDiagnosticsScene.unity
+    guid: 4454b271ed3c1474cbd0f6da3df04970
+  - enabled: 1
+    path: Assets/Scenes/P3_ShaderRenderingScene.unity
+    guid: a3300001e7b44c918b2d5f01a9c30001
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 9aebe25a7253f08418d995d36f7ab680, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 9f0cba5f0e8a8f644a84f84d13f6db0b, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 3c775aa4264dabe43aed1aa8169fa694, type: 2}

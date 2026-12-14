@@ -1,0 +1,43 @@
+# Folder Cache Sementara Unity (Wajib Diabaikan)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# File Project Visual Studio / Rider
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# File Build Hasil Akhir APK
+*.apk
+*.aab
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# File sementara editor dan backup Unity
+.utmp/
+.vs/
+AR_P1_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+/AR_Lanjut_P1_42240191/
+/backup/
+
+# File pemulihan Unity
+/Assets/_Recovery/
